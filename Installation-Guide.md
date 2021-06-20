@@ -20,3 +20,5 @@
    - Execute "[database-setup.sql](https://github.com/p17griv/beehive-control/blob/main/database-setup.sql)" file so as to setup application's database.
    - Change the MQTT Broker's address in "home.php" file.
 6. **_Optional:_** Install the Android application on your Android mobile device using the [APK](https://github.com/p17griv/beehive-control/blob/main/BeehiveControl.apk) provided.
+
+![Beehive Control - Data Flow](https://github.com/p17griv/beehive-control/blob/main/imgs/data-flow.png)
