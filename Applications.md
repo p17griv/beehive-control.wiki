@@ -5,3 +5,32 @@
 - **Create an account:**
 
 ![](https://github.com/p17griv/beehive-control/blob/main/imgs/sign-up.png)
+***
+
+- **Sign in to an existing one:**
+
+![](https://github.com/p17griv/beehive-control/blob/main/imgs/sign-in.png)
+***
+
+- **Add their "Beehive Control Arduino Kits" to their account:**
+
+![](https://github.com/p17griv/beehive-control/blob/main/imgs/add-kit.png)
+***
+
+- **Monitor Kit's sensor values in real time:**
+![](https://github.com/p17griv/beehive-control/blob/main/imgs/home.png)
+***
+
+- **Get alerts on detected extreme values:**
+![](https://github.com/p17griv/beehive-control/blob/main/imgs/home.png)
+***
+
+##### Through the android app users are able to do all the above functions of the Web App plus:
+
+- **Monitor their Kit's sensor values in real time, from wherever they are:**
+![](https://github.com/p17griv/beehive-control/blob/main/imgs/android-home1.png)
+***
+
+- **Recieve custom notifications through alert dialogs about detected extreme values:**
+![](https://github.com/p17griv/beehive-control/blob/main/imgs/android-alert-dialog.png)
+***
