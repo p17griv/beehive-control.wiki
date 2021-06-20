@@ -28,9 +28,11 @@
 ##### Through the android app users are able to do all the above functions of the Web App plus:
 
 - **Monitor their Kit's sensor values in real time, from wherever they are:**
-![](https://github.com/p17griv/beehive-control/blob/main/imgs/android-home1.png)
+<img src="https://github.com/p17griv/beehive-control/blob/main/imgs/android-home1.png" alt="" width="250"/>
+
 ***
 
 - **Recieve custom notifications through alert dialogs about detected extreme values:**
-![](https://github.com/p17griv/beehive-control/blob/main/imgs/android-alert-dialog.png)
+<img src="https://github.com/p17griv/beehive-control/blob/main/imgs/android-alert-dialog.png" alt="" width="250"/>
+
 ***
