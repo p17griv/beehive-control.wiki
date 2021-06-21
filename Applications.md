@@ -22,8 +22,10 @@
 ***
 
 - **Get alerts on detected extreme values:**
-![](https://github.com/p17griv/beehive-control/blob/main/imgs/home.png)
+![](https://github.com/p17griv/beehive-control/blob/main/imgs/home-alert.png)
 ***
+
+### <img src="https://github.com/p17griv/beehive-control/blob/main/beehive-control-web/img/logo.png" alt="Beehive Control - Logo" width="50"/> "Beehive Control" - Android Application
 
 ##### Through the android app users are able to do all the above functions of the Web App plus:
 
