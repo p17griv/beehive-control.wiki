@@ -16,4 +16,6 @@ For demonstration purposes, "Beehive Control Arduino Kit" simulated using [Tinke
 
 Finally, "SINK" node prints the data to its serial monitor (instead sending them through GSM). In order to collect serial monitor's data and send them to the gateway server through POST requests, "[Gext-tinkercad](https://github.com/riggas-ionio/smart-iot/tree/master/Gext-tinkercad)" browser extension was used.
 
+More details about how it works can be found at "[Installation Guide](https://github.com/p17griv/beehive-control/wiki/Installation-Guide)" wiki page.
+
 <img src="https://github.com/p17griv/beehive-control/blob/main/imgs/arduino-circuit.png" alt="Beehive Control Arduino Kit - Tinkercad"/>
