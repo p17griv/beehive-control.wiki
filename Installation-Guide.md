@@ -1,5 +1,5 @@
 #### Instructions for running the demo (Linux):
-1. **Setup "Beehive Control Arduino Kit":** In "[arduino](https://github.com/p17griv/beehive-control/tree/main/arduino)" there is a ".brd" file containing the circuit, so as to be imported to Tinkercad. There are also two ".ino" files containg the code of "SINK" node and beehive nodes. You can also add more beehive nodes, change the frequency "SINK" node requests data from the beehives, change the Kit's identification code ("kitId"), etc.
+1. **Setup "Beehive Control Arduino Kit":** In "[arduino](https://github.com/p17griv/beehive-control/tree/main/arduino)" directory there is a ".brd" file containing the circuit, so as to be imported to Tinkercad. There are also two ".ino" files containg the code of "SINK" node and beehive nodes. You can also add more beehive nodes, change the frequency "SINK" node requests data from the beehives, change the Kit's identification code ("kitId"), etc.
 2. **Collect data from serial monitor:** 
    - Add "[Gext-tinkercad](https://github.com/riggas-ionio/smart-iot/tree/master/Gext-tinkercad)" extension at your browser. 
    - Start the simulation at Tinkercad and select the extension. 
